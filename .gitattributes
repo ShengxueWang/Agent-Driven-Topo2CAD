@@ -1,0 +1,4 @@
+*.CATPart binary
+*.stl binary
+*.step binary
+*.md text eol=lf
